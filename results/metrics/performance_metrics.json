@@ -1,0 +1,23 @@
+{
+    "modelo": {
+        "tiempo_carga_segundos": 0.17295590000139782,
+        "inferencias_locales": 1000,
+        "tiempo_promedio_inferencia_segundos": 0.03247820439999305,
+        "tiempo_promedio_inferencia_ms": 32.47820439999305
+    },
+    "api_secuencial": {
+        "solicitudes": 100,
+        "tiempo_total_segundos": 8.135028500000772,
+        "latencia_promedio_ms": 81.19769699989774,
+        "latencia_p95_ms": 94.5346450001125,
+        "throughput_solicitudes_segundo": 12.292519934010128
+    },
+    "api_concurrente": {
+        "solicitudes": 100,
+        "usuarios_concurrentes": 5,
+        "tiempo_total_segundos": 4.996681200000239,
+        "latencia_promedio_ms": 247.41922000002887,
+        "latencia_p95_ms": 297.6869499994791,
+        "throughput_solicitudes_segundo": 20.01328401739843
+    }
+}
