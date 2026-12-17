@@ -21,7 +21,7 @@ st.set_page_config(
 # Dirección de nuestra API
 API_URL = os.getenv(
     "API_URL",
-    "http://127.0.0.1:8000/predict"
+    "https://clasificador-tumores-api.onrender.com/predict"
 )
 
 
@@ -123,7 +123,7 @@ if submitted:
             response = requests.post(
                 API_URL,
                 json={"features": input_values},
-                timeout=15
+                timeout=120
             )
 
             response.raise_for_status()
